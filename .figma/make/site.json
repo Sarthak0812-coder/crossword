@@ -1,0 +1,10 @@
+{
+  "description": "Enables seamless AI and human agent customer support with clear message distinction, real-time typing, and responsive chat for efficient user assistance.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
